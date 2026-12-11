@@ -27,7 +27,8 @@
   .hero { color: #fff; justify-content: flex-end; }
   .hero .bg { position: absolute; inset: 0; background: linear-gradient(160deg, #0e3a36 0%, #0f6b5c 55%, #128a72 100%); }
   .hero .bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 82% 18%, rgba(143,208,189,.35), transparent 55%), radial-gradient(circle at 15% 75%, rgba(143,208,189,.22), transparent 50%); }
-  .hero .content { position: relative; padding: 28px 24px 34px; }
+  .hero .content { position: relative; padding: 28px 24px 34px; isolation: isolate; }
+  .hero .content::before { content: ""; position: absolute; left: -24px; right: -24px; top: -120px; bottom: -34px; z-index: -1; background: linear-gradient(to top, rgba(6,32,29,.94) 0%, rgba(6,32,29,.86) 46%, rgba(6,32,29,.55) 76%, rgba(6,32,29,0) 100%); }
   .eyebrow { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--mint); font-weight: 600; }
   .hero h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.08; font-weight: 600; margin: 8px 0 4px; }
   .hero h1 em { font-style: italic; color: var(--mint); }
